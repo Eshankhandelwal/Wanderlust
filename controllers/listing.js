@@ -30,6 +30,8 @@ module.exports.createListing = async (req, res) => {
   res.redirect("/listings");
 };
 
+
+
 module.exports.editListing = async (req, res) => {
   let { id } = req.params;
   const listing = await Listing.findById(id);
